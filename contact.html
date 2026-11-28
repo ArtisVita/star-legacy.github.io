@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты | Звёздное Наследие</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+
+    <header>
+        <img src="images/logo.png" alt="Звёздное Наследие" class="logo-img">
+        <a href="index.html" class="logo">Звёздное Наследие</a>
+        <div class="subtitle">Связь с Архивами</div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="journey.html">Выбор пути</a></li>
+            <li><a href="contact.html" class="active">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        
+        <h1>Связаться с Архивами</h1>
+        <p style="color: var(--gray); text-align: center; margin-bottom: 2rem;">
+            Есть вопросы, предложения или хотите сотрудничать? Мы на связи.
+        </p>
+
+                <div class="contact-email">
+            <p style="margin-bottom: 1rem; color: var(--gray);">Основной email для связи:</p>
+            <a href="#" id="mail-link">…</a>
+        </div>
+
+        <script>
+            (function () {
+                var user = 'pruha95', domain = 'bk', tld = 'ru';
+                var a = document.getElementById('mail-link');
+                a.href = 'mailto:' + user + '@' + domain + '.' + tld;
+                a.textContent = user + '@' + domain + '.' + tld;
+            })();
+        </script>
+
+        <form class="contact-form" name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+                        <p style="display:none">
+                <input type="text" name="bot-field" tabindex="-1" autocomplete="off">
+            </p>
+           
+	 <div class="form-group">
+                <label for="name">Ваше имя</label>
+                <input type="text" id="name" name="name" required placeholder="Введите имя">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required placeholder="your@email.com">
+            </div>
+
+            <div class="form-group">
+                <label for="message">Сообщение</label>
+                <textarea id="message" name="message" required placeholder="Ваше сообщение..."></textarea>
+            </div>
+
+            <div style="text-align: center;">
+                <button type="submit" class="btn">Отправить сообщение</button>
+            </div>
+
+        </form>
+
+        <div style="text-align: center; margin: 3rem 0;">
+            <a href="index.html" class="btn">На главную</a>
+        </div>
+
+    </div>
+
+            <footer>
+        <div class="footer-access">Уровень доступа: Гость</div>
+        <div class="footer-warning">⚠ Несанкционированный доступ к архивам Доминиона карается смертью</div>
+        <div class="footer-legal">
+            © 2026 Вселенная «Звёздное Наследие». Все права защищены. ·
+            <a href="legal.html">Авторские права и политика конфиденциальности</a> ·
+            16+
+        </div>
+    </footer>
+
+</body>
+</html>
